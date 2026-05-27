@@ -1,0 +1,44 @@
+{
+  "lastUpdated": "2026-05-16T09:25:47.620Z",
+  "pathway": {
+    "name": "Modern React Engineer",
+    "version": "1.0.0",
+    "overallScore": 0,
+    "completionPercentage": 0,
+    "badgeLevel": "none",
+    "totalChallenges": 53,
+    "completedChallenges": 0
+  },
+  "courses": {
+    "01-react-fundamentals": {
+      "courseId": "01-react-fundamentals",
+      "courseName": "React Fundamentals",
+      "averageScore": 0,
+      "completionPercentage": 0,
+      "badgeLevel": "none",
+      "totalChallenges": 23,
+      "completedChallenges": 0,
+      "challenges": {}
+    },
+    "02-redux-rtk-query": {
+      "courseId": "02-redux-rtk-query",
+      "courseName": "Redux & RTK Query",
+      "averageScore": 0,
+      "completionPercentage": 0,
+      "badgeLevel": "none",
+      "totalChallenges": 13,
+      "completedChallenges": 0,
+      "challenges": {}
+    },
+    "03-nextjs-app-router": {
+      "courseId": "03-nextjs-app-router",
+      "courseName": "Next.js App Router",
+      "averageScore": 0,
+      "completionPercentage": 0,
+      "badgeLevel": "none",
+      "totalChallenges": 17,
+      "completedChallenges": 0,
+      "challenges": {}
+    }
+  }
+}
